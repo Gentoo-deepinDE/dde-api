@@ -1,0 +1,116 @@
+# github.com/alecthomas/template v0.0.0-20190718012654-fb15b899a751
+## explicit
+github.com/alecthomas/template
+github.com/alecthomas/template/parse
+# github.com/alecthomas/units v0.0.0-20211218093645-b94a6e3cc137
+## explicit; go 1.15
+github.com/alecthomas/units
+# github.com/davecgh/go-spew v1.1.1
+## explicit
+github.com/davecgh/go-spew/spew
+# github.com/disintegration/imaging v1.6.2
+## explicit
+github.com/disintegration/imaging
+# github.com/fogleman/gg v1.3.0
+## explicit
+github.com/fogleman/gg
+# github.com/fsnotify/fsnotify v1.5.4
+## explicit; go 1.16
+github.com/fsnotify/fsnotify
+# github.com/godbus/dbus/v5 v5.1.0
+## explicit; go 1.12
+github.com/godbus/dbus/v5
+github.com/godbus/dbus/v5/introspect
+github.com/godbus/dbus/v5/prop
+# github.com/golang/freetype v0.0.0-20170609003504-e2365dfdc4a0
+## explicit
+github.com/golang/freetype/raster
+github.com/golang/freetype/truetype
+# github.com/google/go-cmp v0.5.9
+## explicit; go 1.13
+# github.com/gosexy/gettext v0.0.0-20160830220431-74466a0a0c4a
+## explicit
+github.com/gosexy/gettext
+# github.com/linuxdeepin/go-dbus-factory v0.0.0-20260227070938-bcb8d12841ab
+## explicit; go 1.20
+github.com/linuxdeepin/go-dbus-factory/org.desktopspec.ConfigManager
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.application1
+github.com/linuxdeepin/go-dbus-factory/session/org.deepin.dde.sessionmanager1
+github.com/linuxdeepin/go-dbus-factory/session/org.kde.kwin
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.dbus
+github.com/linuxdeepin/go-dbus-factory/system/org.freedesktop.policykit1
+# github.com/linuxdeepin/go-gir v0.0.0-20251127080441-d9c47dbb6da4
+## explicit; go 1.20
+github.com/linuxdeepin/go-gir/gio-2.0
+github.com/linuxdeepin/go-gir/glib-2.0
+github.com/linuxdeepin/go-gir/gobject-2.0
+github.com/linuxdeepin/go-gir/gudev-1.0
+# github.com/linuxdeepin/go-lib v0.0.0-20260205120541-a1f572ce1442
+## explicit; go 1.15
+github.com/linuxdeepin/go-lib
+github.com/linuxdeepin/go-lib/asound
+github.com/linuxdeepin/go-lib/dbusutil
+github.com/linuxdeepin/go-lib/dbusutil/proxy
+github.com/linuxdeepin/go-lib/encoding/kv
+github.com/linuxdeepin/go-lib/gdkpixbuf
+github.com/linuxdeepin/go-lib/graphic
+github.com/linuxdeepin/go-lib/imgutil
+github.com/linuxdeepin/go-lib/keyfile
+github.com/linuxdeepin/go-lib/locale
+github.com/linuxdeepin/go-lib/log
+github.com/linuxdeepin/go-lib/pinyin
+github.com/linuxdeepin/go-lib/pulse
+github.com/linuxdeepin/go-lib/pulse/simple
+github.com/linuxdeepin/go-lib/sound_effect
+github.com/linuxdeepin/go-lib/sound_effect/theme
+github.com/linuxdeepin/go-lib/stb_vorbis
+github.com/linuxdeepin/go-lib/strv
+github.com/linuxdeepin/go-lib/users/passwd
+github.com/linuxdeepin/go-lib/utils
+github.com/linuxdeepin/go-lib/xdg/basedir
+# github.com/linuxdeepin/go-x11-client v0.0.0-20230131052004-7503e2337ee1
+## explicit
+github.com/linuxdeepin/go-x11-client
+github.com/linuxdeepin/go-x11-client/ext/randr
+github.com/linuxdeepin/go-x11-client/ext/render
+# github.com/pmezard/go-difflib v1.0.0
+## explicit
+github.com/pmezard/go-difflib/difflib
+# github.com/stretchr/objx v0.5.0
+## explicit; go 1.12
+github.com/stretchr/objx
+# github.com/stretchr/testify v1.8.1
+## explicit; go 1.13
+github.com/stretchr/testify/assert
+github.com/stretchr/testify/mock
+github.com/stretchr/testify/require
+github.com/stretchr/testify/suite
+# github.com/youpy/go-riff v0.1.0
+## explicit
+github.com/youpy/go-riff
+# github.com/youpy/go-wav v0.3.2
+## explicit; go 1.14
+github.com/youpy/go-wav
+# github.com/zaf/g711 v0.0.0-20220109202201-cf0017bf0359
+## explicit; go 1.17
+github.com/zaf/g711
+# golang.org/x/image v0.10.0
+## explicit; go 1.12
+golang.org/x/image/bmp
+golang.org/x/image/ccitt
+golang.org/x/image/draw
+golang.org/x/image/font
+golang.org/x/image/font/basicfont
+golang.org/x/image/math/f64
+golang.org/x/image/math/fixed
+golang.org/x/image/tiff
+golang.org/x/image/tiff/lzw
+# golang.org/x/sys v0.5.0
+## explicit; go 1.17
+golang.org/x/sys/unix
+# gopkg.in/alecthomas/kingpin.v2 v2.2.6
+## explicit
+gopkg.in/alecthomas/kingpin.v2
+# gopkg.in/yaml.v3 v3.0.1
+## explicit
+gopkg.in/yaml.v3
