@@ -6,7 +6,7 @@ Ubuntu `ubuntu-deepinde` PPA.
 
 ## What is in here
 
-- Upstream `dde-api` 6.3.0 source code.
+- Upstream `dde-api` 6.3.1 source code.
 - A complete Go `vendor/` tree, so the project builds offline.
 - The patch set from `dde-overlay` already applied to the tree.
 
@@ -27,7 +27,7 @@ here and used by both.
 | Upstream project | https://github.com/linuxdeepin/dde-api |
 | Patch source of truth | https://github.com/Gentoo-deepinDE/dde-overlay (`dde-base/dde-api/files/`) |
 | Ubuntu packaging | https://github.com/Gentoo-deepinDE/ubuntu-dde (`packages/dde-api/`) |
-| This snapshot | tag `6.3.0` of this repository |
+| This snapshot | tag `6.3.1` of this repository |
 
 Patches are authored and reviewed in `dde-overlay` first.  This repository
 only carries the merged result.  Ubuntu packaging consumes the tag as its
@@ -48,7 +48,7 @@ install targets.
 ## Versioning
 
 Tags follow the upstream release plus the packaging snapshot revision, for
-example `6.3.0`.  When the overlay patch set changes, the tag is rebuilt and
+example `6.3.1`.  When the overlay patch set changes, the tag is rebuilt and
 the Ubuntu source package is regenerated from the new tag.
 
 ## Acknowledgements

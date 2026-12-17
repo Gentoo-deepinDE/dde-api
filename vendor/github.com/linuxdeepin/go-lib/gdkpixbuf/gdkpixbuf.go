@@ -4,7 +4,7 @@
 
 package gdkpixbuf
 
-// #cgo pkg-config: gdk-3.0 gdk-pixbuf-xlib-2.0 gdk-x11-3.0 x11
+// #cgo pkg-config: gdk-3.0 gdk-x11-3.0 x11
 // #cgo LDFLAGS: -lm
 // #include <stdlib.h>
 // #include "gdk_pixbuf_utils.h"

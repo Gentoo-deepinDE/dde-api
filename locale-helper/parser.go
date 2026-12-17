@@ -95,7 +95,9 @@ func (finfo *localeFileInfo) Save(file string) error {
 func (finfo *localeFileInfo) toggleLocale(locale string, enabled bool) {
 	var infos LocaleLangInfos
 	for _, info := range finfo.Infos {
-		if info.Locale == locale {
+		// Gentoo's /etc/locale.gen lists bare locale names (zh_CN), while
+		// callers pass the full codeset (zh_CN.UTF-8).  Match either form.
+		if info.Locale == locale || baseLocale(info.Locale) == baseLocale(locale) {
 			info.Enabled = enabled
 		}
 		infos = append(infos, info)
@@ -153,9 +155,23 @@ func (finfo *localeFileInfo) unmarshal() string {
 	return content
 }
 
+// baseLocale strips a codeset suffix while preserving a modifier, so
+// "ca_ES.UTF-8@valencia" becomes "ca_ES@valencia".
+func baseLocale(locale string) string {
+	at := strings.IndexByte(locale, '@')
+	dot := strings.IndexByte(locale, '.')
+	if dot < 0 {
+		return locale
+	}
+	if at > dot {
+		return locale[:dot] + locale[at:]
+	}
+	return locale[:dot]
+}
+
 func (infos LocaleLangInfos) IsLocaleExist(locale string) bool {
 	for _, info := range infos {
-		if info.Locale == locale {
+		if info.Locale == locale || baseLocale(info.Locale) == baseLocale(locale) {
 			return true
 		}
 	}
